@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consumption | Brian's Coffee Storage</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav>
+    <h1><a href="../index.html">Brian's Coffee Storage</a></h1>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="beans.html">Beans</a></li>
+      <li><a href="add-bean.html">Add Bean</a></li>
+      <li><a href="consumption.html">Consumption</a></li>
+      <li><a href="review.html">Review</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Consumption</h2>
+
+    <div class="form-container">
+      <div class="form-group">
+        <label>Select Bean *</label>
+        <select id="bean-select">
+          <option value="">Select a bean</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Remaining Stock</label>
+        <p id="remain-info" class="info-text">—</p>
+      </div>
+      <div class="form-group">
+        <label>Amount (g) *</label>
+        <input type="number" id="amount" placeholder="e.g. 15">
+      </div>
+      <div class="form-group">
+        <label>Date *</label>
+        <input type="date" id="consumption-date">
+      </div>
+      <div class="form-group">
+        <label>Notes</label>
+        <input type="text" id="consumption-memo" placeholder="e.g. Morning hand drip">
+      </div>
+      <button id="save-btn">Save</button>
+    </div>
+
+    <h3>History</h3>
+    <div id="consumption-list">Loading...</div>
+  </main>
+
+  <script type="module" src="consumption.js"></script>
+</body>
+</html>

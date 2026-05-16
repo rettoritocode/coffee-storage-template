@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beans | Brian's Coffee Storage</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav>
+    <h1><a href="../index.html">Brian's Coffee Storage</a></h1>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="beans.html">Beans</a></li>
+      <li><a href="add-bean.html">Add Bean</a></li>
+      <li><a href="consumption.html">Consumption</a></li>
+      <li><a href="review.html">Review</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Beans</h2>
+    <div class="filter-bar">
+      <input type="text" id="search" placeholder="Search by name or origin">
+      <select id="filter-origin">
+        <option value="">All Origins</option>
+      </select>
+      <select id="filter-type">
+        <option value="">All Types</option>
+        <option value="single">Single Origin</option>
+        <option value="blend">Blend</option>
+      </select>
+    </div>
+
+    <div id="bean-list" class="bean-grid">
+      <p id="loading-msg">Loading...</p>
+    </div>
+  </main>
+
+  <script type="module" src="beans.js"></script>
+</body>
+</html>

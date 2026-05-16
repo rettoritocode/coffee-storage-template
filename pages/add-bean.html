@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Bean | Brian's Coffee Storage</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav>
+    <h1><a href="../index.html">Brian's Coffee Storage</a></h1>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="beans.html">Beans</a></li>
+      <li><a href="add-bean.html">Add Bean</a></li>
+      <li><a href="consumption.html">Consumption</a></li>
+      <li><a href="review.html">Review</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Add Bean</h2>
+    <div class="form-container">
+
+      <div class="form-group">
+        <label>Bean Name *</label>
+        <input type="text" id="name" placeholder="e.g. Yirgacheffe G1">
+      </div>
+
+      <div class="form-group">
+        <label>Vendor *</label>
+        <input type="text" id="vendor" placeholder="e.g. Momos Coffee">
+      </div>
+
+      <div class="form-group">
+        <label>Type</label>
+        <select id="bean-type">
+          <option value="single">Single Origin</option>
+          <option value="blend">Blend</option>
+        </select>
+      </div>
+
+      <div class="form-group" id="origin-group">
+        <label>Origin</label>
+        <input type="text" id="origin" placeholder="e.g. Ethiopia">
+      </div>
+
+      <div class="form-group">
+        <label>Variety</label>
+        <input type="text" id="variety" placeholder="e.g. Heirloom">
+      </div>
+
+      <div class="form-group">
+        <label>Farm</label>
+        <input type="text" id="farm" placeholder="e.g. Kochere Farm">
+      </div>
+
+      <div class="form-group">
+        <label>Altitude (masl)</label>
+        <input type="number" id="altitude" placeholder="e.g. 1800">
+      </div>
+
+      <div class="form-group">
+        <label>Process</label>
+        <input type="text" id="process" placeholder="e.g. Washed, Natural">
+      </div>
+
+      <div class="form-group">
+        <label>Roast Level</label>
+        <select id="roast-level">
+          <option value="">Not selected</option>
+          <option value="light">Light</option>
+          <option value="medium-light">Medium Light</option>
+          <option value="medium">Medium</option>
+          <option value="medium-dark">Medium Dark</option>
+          <option value="dark">Dark</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Tasting Notes</label>
+        <input type="text" id="tasting-notes" placeholder="e.g. Blueberry, Jasmine, Peach">
+      </div>
+
+      <div class="form-group">
+        <label>Weight (g) *</label>
+        <input type="number" id="weight" placeholder="e.g. 200">
+      </div>
+
+      <div class="form-group">
+        <label>Price (KRW) *</label>
+        <input type="number" id="price" placeholder="e.g. 25000">
+      </div>
+
+      <div class="form-group">
+        <label>Purchase Date *</label>
+        <input type="date" id="purchase-date">
+      </div>
+
+      <div class="form-group">
+        <label>Notes</label>
+        <textarea id="memo" rows="3" placeholder="Additional notes"></textarea>
+      </div>
+
+      <button id="save-btn">Save</button>
+    </div>
+  </main>
+
+  <script type="module" src="add-bean.js"></script>
+</body>
+</html>

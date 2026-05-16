@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brian's Coffee Storage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h1><a href="index.html">Brian's Coffee Storage</a></h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pages/beans.html">Beans</a></li>
+      <li><a href="pages/add-bean.html">Add Bean</a></li>
+      <li><a href="pages/consumption.html">Consumption</a></li>
+      <li><a href="pages/review.html">Review</a></li>
+      <li><a href="pages/analytics.html">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Dashboard</h2>
+    <div class="dashboard-cards">
+      <div class="card">
+        <span class="card-label">Current Beans</span>
+        <strong id="bean-count">—</strong>
+      </div>
+      <div class="card">
+        <span class="card-label">Monthly Usage</span>
+        <strong><span id="monthly-consumption">—</span> <small style="font-size:1rem;font-weight:400;color:var(--text-muted)">g</small></strong>
+      </div>
+      <div class="card">
+        <span class="card-label">Monthly Spend</span>
+        <strong><span id="monthly-cost">—</span> <small style="font-size:1rem;font-weight:400;color:var(--text-muted)">KRW</small></strong>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

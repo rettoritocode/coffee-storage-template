@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics | Brian's Coffee Storage</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav>
+    <h1><a href="../index.html">Brian's Coffee Storage</a></h1>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="beans.html">Beans</a></li>
+      <li><a href="add-bean.html">Add Bean</a></li>
+      <li><a href="consumption.html">Consumption</a></li>
+      <li><a href="review.html">Review</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Analytics</h2>
+
+    <div class="analytics-grid">
+
+      <div class="analytics-card">
+        <h3>Monthly Usage (g)</h3>
+        <canvas id="chart-monthly-consumption"></canvas>
+      </div>
+
+      <div class="analytics-card">
+        <h3>Monthly Spend (KRW)</h3>
+        <canvas id="chart-monthly-cost"></canvas>
+      </div>
+
+      <div class="analytics-card">
+        <h3>Purchases by Origin</h3>
+        <canvas id="chart-origin"></canvas>
+      </div>
+
+      <div class="analytics-card">
+        <h3>Avg. Rating by Origin</h3>
+        <canvas id="chart-rating"></canvas>
+      </div>
+
+    </div>
+
+    <div class="summary-cards">
+      <div class="card">
+        <span class="card-label">Total Beans</span>
+        <strong id="total-beans">—</strong>
+      </div>
+      <div class="card">
+        <span class="card-label">Total Spend</span>
+        <strong id="total-cost">—</strong>
+      </div>
+      <div class="card">
+        <span class="card-label">Avg. Monthly Usage</span>
+        <strong id="avg-consumption">—</strong>
+      </div>
+      <div class="card">
+        <span class="card-label">Top Origin</span>
+        <strong id="top-origin">—</strong>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="analytics.js"></script>
+</body>
+</html>
